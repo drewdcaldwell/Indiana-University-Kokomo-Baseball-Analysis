@@ -1,0 +1,5 @@
+python -m streamlit run controls.py
+
+python scrape_iuk_roster.py --url https://iukcougars.com/sports/baseball/roster --team IU-Kokomo --out roster.csv
+
+python scrape_tw_roster.py --url https://www.twbulldogs.com/sports/bsb/2024-25/roster --team Tennessee_Wesleyan --out twu_roster.csv

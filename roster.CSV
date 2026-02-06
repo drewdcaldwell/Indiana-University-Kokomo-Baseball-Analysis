@@ -1,0 +1,75 @@
+player_number,first_name,last_name,bats,throws,position,team
+1 ,Bradyn,Douglas,L,R,INF/OF,IU-Kokomo
+3 ,Cam,Howard,R,R,RHP,IU-Kokomo
+4 ,Corbin,Napier,R,R,,IU-Kokomo
+5 ,Rodney,Rachel,R,R,OF,IU-Kokomo
+6 ,Jude,Ruddy,R,R,C/OF,IU-Kokomo
+7 ,Noah,Wolf,R,R,INF,IU-Kokomo
+8 ,Jack,Taulman,S,R,C/OF,IU-Kokomo
+9 ,Josh,Wilson,R,R,RHP/OF,IU-Kokomo
+10,Brock,Taulman,R,R,UTIL,IU-Kokomo
+11,Max,French,R,R,,IU-Kokomo
+12,AJ,Burkhalter,L,L,LHP,IU-Kokomo
+13,Kolten,Berry,R,R,RHP,IU-Kokomo
+14,Caden,Whitehead,R,R,INF,IU-Kokomo
+15,Owen,Norris,L,L,LHP,IU-Kokomo
+16,Jedvier,Garcia,R,R,INF,IU-Kokomo
+17,Cameron,Heaney,R,R,RHP,IU-Kokomo
+18,Luke,Hanson,R,R,C,IU-Kokomo
+19,Koen,Berry,R,R,RHP,IU-Kokomo
+20,Luke,McDonald,R,R,RHP,IU-Kokomo
+21,Asa,Christie,R,R,RHP,IU-Kokomo
+22,Luke,Pluimer,L,L,LHP,IU-Kokomo
+23,Riley,Sands,L,L,OF,IU-Kokomo
+24,Payton,Hankins,L,R,OF,IU-Kokomo
+25,Jayson,Chaffee,L,R,RHP,IU-Kokomo
+26,Brett,Huiner,L,L,LHP,IU-Kokomo
+27,Peyton,Lear,R,R,,IU-Kokomo
+28,Alec,Murphy,R,R,RHP,IU-Kokomo
+29,Jake,Seuferer,R,R,C,IU-Kokomo
+30,Nate,Montgomery,L,R,OF,IU-Kokomo
+32,Anthony,Nino,R,R,C,IU-Kokomo
+33,Ryan,Lawson,R,R,INF,IU-Kokomo
+34,Joe,Wright,R,L,LHP,IU-Kokomo
+35,Jacob,Forson,R,R,RHP,IU-Kokomo
+37,Kaleb,Shelton,R,R,RHP,IU-Kokomo
+43,Nathan,Olsen,R,R,INF,IU-Kokomo
+44,Xavier,Yeagy,R,R,RHP,IU-Kokomo
+45,Andrew,Youmans,R,R,C,IU-Kokomo
+1,Devin,Dixon,R,R,INF,Tennessee_Wesleyan
+2,Josh,Shelly,R,R,INF,Tennessee_Wesleyan
+3,Jonathan,Bosque,R,R,INF,Tennessee_Wesleyan
+4,Jalan,Chambers,L,L,LHP,Tennessee_Wesleyan
+5,Jacob,Tolson,R,R,C,Tennessee_Wesleyan
+6,Matthew,Pledge,R,R,RHP,Tennessee_Wesleyan
+7,Blake,Peyton,L,L,LHP,Tennessee_Wesleyan
+8,Cameron,Goffar,R,R,RHP,Tennessee_Wesleyan
+9,Kurtis,Reid,R,R,INF,Tennessee_Wesleyan
+10,Daniel,Davila,R,R,RHP,Tennessee_Wesleyan
+11,Chris,Catalano,R,R,OF,Tennessee_Wesleyan
+12,Hagen,Escoto,R,R,INF,Tennessee_Wesleyan
+13,Christian,Delashmit,R,R,RHP,Tennessee_Wesleyan
+14,Wes,Butler,R,R,RHP,Tennessee_Wesleyan
+15,Gage,Bradley,R,R,RHP,Tennessee_Wesleyan
+16,Brayan,Espinoza,R,R,INF,Tennessee_Wesleyan
+17,Colton,Brumley,R,R,RHP,Tennessee_Wesleyan
+18,Ayden,Mansfield,R,R,RHP,Tennessee_Wesleyan
+20,Daniel,Batcher,L,L,LHP,Tennessee_Wesleyan
+21,Daniel,Stewart,R,R,C,Tennessee_Wesleyan
+22,Kruise,Newman,L,R,OF,Tennessee_Wesleyan
+23,Jack,Stevens,R,R,OF,Tennessee_Wesleyan
+24,Justin,Jackson,L,L,LHP,Tennessee_Wesleyan
+25,Julian,Berinti,L,L,LHP,Tennessee_Wesleyan
+26,Troy,James,S,R,C,Tennessee_Wesleyan
+27,Niko,Marinacci,R,R,INF,Tennessee_Wesleyan
+28,Caiden,Johnson,L,L,LHP,Tennessee_Wesleyan
+29,Hunter,Stewart,R,R,RHP,Tennessee_Wesleyan
+31,McGuire,Taylor,L,L,LHP,Tennessee_Wesleyan
+32,Kolton,Reynolds,R,R,OF,Tennessee_Wesleyan
+33,Cody,McGill,L,L,OF,Tennessee_Wesleyan
+34,Corbin,Shaw,R,R,INF,Tennessee_Wesleyan
+35,Nick,Collins,L,L,INF,Tennessee_Wesleyan
+36,Geremy,Garcia,R,R,C,Tennessee_Wesleyan
+38,Jordan,Massis,L,L,OF,Tennessee_Wesleyan
+39,Christopher,Gory,R,R,RHP,Tennessee_Wesleyan
+40,Carson,Clark,R,R,RHP,Tennessee_Wesleyan

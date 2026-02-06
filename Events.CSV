@@ -1,0 +1,3 @@
+timestamp,game_date,opponent,venue,inning,batter_team,batter_number,batter_bats,pitcher_team,pitcher_number,pitcher_throws,balls,strikes,outs,on_first,on_second,on_third,result,notes
+2026-01-28T11:18:03,2026-01-28,Opponent,Home,1 Top,Tennessee_Wesleyan,4,L,IU-Kokomo,18,R,1,1,0,1,1,1,Home Run,
+2026-01-28T11:20:48,2026-01-28,Opponent,Home,1 Top,Tennessee_Wesleyan,4,L,IU-Kokomo,18,R,1,1,0,1,1,1,In Progress,

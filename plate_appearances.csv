@@ -1,0 +1,5 @@
+pa_id,game_id,inning_num,half,batter_team,batter_id,pitcher_team,pitcher_id,start_balls,start_strikes,end_balls,end_strikes,start_on_first,start_on_second,start_on_third,start_outs,result,rbi,batter_scored,notes,created_at,updated_at
+3a4686e8-fbc9-42eb-a4c2-6c6fc360c119,1,1,Top,IU-Kokomo,17,Tennessee_Wesleyan,41,0,0,1,0,0,0,0,0,Single,0,0,,2026-01-28T11:41:59,2026-01-28T11:41:59
+f114209b-8674-4c45-877a-9df6a443b4ab,1,1,Top,IU-Kokomo,19,Tennessee_Wesleyan,41,0,0,1,1,0,0,0,0,Home Run,1,0,,2026-01-28T11:42:56,2026-01-28T11:42:56
+39de1361-6743-4500-b6ca-0c10b7d5c22c,1,1,Top,IU-Kokomo,14,Tennessee_Wesleyan,41,0,0,0,1,1,1,1,0,Double,0,0,,2026-01-28T11:45:32,2026-01-28T11:45:32
+99201190-6541-47c8-a07d-7cb6f95fec7e,1,1,Top,IU-Kokomo,17,Tennessee_Wesleyan,41,0,0,0,0,0,0,0,0,Home Run,1,1,,2026-01-28T11:53:17,2026-01-28T11:53:17
